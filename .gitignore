@@ -1,0 +1,7 @@
+
+# To exclude python checkpoints
+*.ipynb_checkpoints*
+
+*$*
+
+*System*
